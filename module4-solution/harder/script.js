@@ -1,21 +1,3 @@
-// ***************************
-// FULL WORKING VERSION
-// ***************************
-
-// helloSpeaker object
-var helloSpeaker = {
-  speak: function(name) {
-    console.log("Hello " + name);
-  }
-};
-
-// byeSpeaker object
-var byeSpeaker = {
-  speak: function(name) {
-    console.log("Good Bye " + name);
-  }
-};
-
 // Main script wrapped in an IIFE
 (function() {
 
